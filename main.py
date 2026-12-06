@@ -29,7 +29,7 @@ Pagi ini sapunya menangkap sesuatu yang berat: sebuah "selamat tinggal" biru puc
 
 Perempuan itu menggenggamnya erat lalu menelepon ibunya. "Bu, aku berangkat. Selamat tinggal. Aku sayang Ibu." Di seberang, isak berubah menjadi tawa lega.
 
-Di ujung sapu Marni, kunang-kunang biru lain mulai berdenyut: sebuah "selamat tinggal" miliknya sendiri, yang dua puluh tahun lalu tak pernah ia ucapkan pada ayahnya. Kali ini, ia tidak menyapunya pergi."""
+Di ujung sapu Marni, kunang-kunang biru lain mulai berdenyut: sebuah "selamat tinggal" miliknya sendiri, yang dua puluh tahun lalu tak pernah ia ucapkan pada ayahnya. Kali ini, ia menggenggamnya erat dan tersenyum."""
 
 MAX_CHARS = 1000
 
